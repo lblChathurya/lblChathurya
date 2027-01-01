@@ -27,10 +27,10 @@ and explainable financial decision support for Sri Lanka.
 
 | Project | Focus |
 | :--- | :--- |
-| Supplier Master Matching | Backend engineering, NLP and data matching |
-| Ammehula 360° | Full-stack restaurant management |
-| Fish Heist | Java game development |
-| Florophile | Full-stack e-commerce |
+| [Supplier Master Matching](https://github.com/lblChathurya/supplier_matching) | Backend engineering, NLP and data matching |
+| [Ammehula 360°](https://github.com/lochanachamod/ammehula-system) | Full-stack restaurant management |
+| [Fish Heist](https://github.com/lblChathurya/fish-heist) | Java game development |
+| [Florophile](https://github.com/lblChathurya/Florophile-Flower-Shop) | Full-stack e-commerce |
 | [Student Retention Triage](https://github.com/lblChathurya/Student-Retention-Triage-Engine) | Applied machine learning |
 | [Student Grade Prediction](https://github.com/lblChathurya/Student-Grade-Prediction-System) | Predictive analytics |
 
