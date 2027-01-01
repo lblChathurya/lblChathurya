@@ -1,5 +1,5 @@
 
-![Layangi Chathurya — Software Engineering](./github-header.png.png)
+![Layangi Chathurya — Software Engineering](./github-header.png)
 
 **Computer Science Undergraduate · Software Engineering · Applied Intelligence**
 
